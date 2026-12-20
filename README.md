@@ -1,5 +1,7 @@
 # Job Application Tracker
 
+[![CI](https://github.com/Anmolkhadka797/job-application-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Anmolkhadka797/job-application-tracker/actions/workflows/ci.yml)
+
 A small full-stack web app for tracking job applications from wishlist to offer. It has a Flask REST API backed by SQLite, a responsive single-page interface, and an automated test suite that runs in CI.
 
 ## Features
@@ -25,6 +27,14 @@ python run.py
 ```
 
 Open <http://127.0.0.1:5000>. The database file (`tracker.db`) is created automatically on first run.
+
+## Try a sample workflow
+
+1. Add a fictional company and role with the status **Applied**.
+2. Use the status filter to find the application and update it to **Interview**.
+3. Review the dashboard totals, then try searching by the company name.
+
+This is a local, single-user application. It does not provide authentication, authorization, or a production deployment configuration. Keep the SQLite database private; it is excluded from Git.
 
 ## Run the tests
 
